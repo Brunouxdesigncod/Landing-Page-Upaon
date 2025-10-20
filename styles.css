@@ -1,0 +1,273 @@
+@font-face {
+    font-family: 'Neo Sans Pro';
+    src: url('../fonts/NeoSansPro-Black.eot');
+    src: url('../fonts/NeoSansPro-Black.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/NeoSansPro-Black.woff2') format('woff2'),
+        url('../fonts/NeoSansPro-Black.woff') format('woff'),
+        url('../fonts/NeoSansPro-Black.ttf') format('truetype');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Neo Sans Pro';
+    src: url('../fonts/NeoSansPro-Bold.eot');
+    src: url('../fonts/NeoSansPro-Bold.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/NeoSansPro-Bold.woff2') format('woff2'),
+        url('../fonts/NeoSansPro-Bold.woff') format('woff'),
+        url('../fonts/NeoSansPro-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'Neo Sans Pro';
+    src: url('../fonts/NeoSansPro-Regular.eot');
+    src: url('../fonts/NeoSansPro-Regular.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/NeoSansPro-Regular.woff2') format('woff2'),
+        url('../fonts/NeoSansPro-Regular.woff') format('woff'),
+        url('../fonts/NeoSansPro-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+:root{
+    --light-color:#ffffff;
+    --primary-color: #1d4874;
+    --secondary-color: #9e0909;
+    --terciary-color: #3dafdb;
+    --terciary-color-mobile: #3dafdb;
+}
+.color-light,
+.color-light:hover,
+.color-light:visited,
+.color-light:focus,
+.color-light:active{
+    color: var(--light-color)!important;
+}
+.color-primary{
+    color: var(--primary-color)
+}
+.color-secondary,
+.color-secondary:hover,
+.color-secondary:focus,
+.color-secondary:visited{
+    color: var(--secondary-color)!important
+}
+.bg-primary{
+    background-color: var(--primary-color)!important;
+}
+.bg-light{
+    background-color: var(--light-color);
+}
+.fw-extra-bold{
+    font-weight: 900;
+}
+html{
+    font-size: 16px;
+}
+body{
+    font-family: 'Neo Sans Pro', sans-serif;
+    font-weight: normal;
+    letter-spacing: -.5px;
+    color: var(--light-color);
+    background-color: var(--terciary-color);
+}
+.fs-3 {
+    font-size: 1.9vw !important;
+}
+.fs-5 {
+    font-size: 1.25vw !important;
+}
+.fs-6 {
+    font-size: 1.175vw !important;
+}
+h1{
+    letter-spacing: -1px;
+    font-size: 2.65vw;
+}
+.fs-3 .small{
+    margin-top: -2px;
+    font-size: .45em;
+}
+.border-secondary{
+    border-color: var(--secondary-color)!important;
+}
+.btn.color-secondary{
+    width:100%;
+    max-width: 450px;
+}
+.btn span.border-secondary{
+    padding-left: 45px!important;
+}
+
+.btn-outline-light:hover,
+.btn-outline-light:focus,
+.btn-outline-light:visited,
+.btn-outline-light:active{
+    background-color: unset!important;
+
+}
+.small {
+    font-size: .6em!important;
+    text-transform: uppercase;
+}
+.agera-gothic{
+    font-family: 'agera_gothicextra_bold';
+    font-size: 32px;
+}
+
+.img-fluid { 
+    max-width: 90%;
+    height: auto;
+    position: relative;
+    top: -20px;
+    margin-top: -170px; }
+
+.bg-mobile {
+    max-width: 100%;
+    height: 700px;
+    margin-top: 20px;
+}
+
+.prova-18{
+    background-color: #1d4773;
+    padding: 5px 10px 5px 10px;
+    border-radius: 10px;
+    color: white;
+    margin-left: 2px;
+}
+
+.color-span{
+    color: #1d4874;
+    
+}
+
+@media screen and (max-width:1680px) {
+    html{
+        font-size: 14px;
+    }
+    .agera-gothic {
+        font-size: 27px;
+    }
+}
+@media screen and (max-width:1600px) {
+    html{
+        font-size: 12px;
+    }
+    .agera-gothic {
+        font-size: 25px;
+    }
+    .img-fluid{
+        margin-top: -130px;
+        height: auto;
+    }
+}
+@media screen and (max-width:1440px) {
+    html{
+        font-size: 11px;
+    }    
+}
+@media screen and (max-width:1400px) {
+    .img-fluid{
+        margin-top: -180px;
+    }
+}
+@media screen and (max-width:1366px) {
+    html{
+        font-size: 10px;
+    } 
+    .img-fluid{
+        margin-top: -70px;
+        max-width: 70%;
+    }
+    .agera-gothic {
+        font-size: 20px;
+    }
+    .btn.color-secondary {
+        width: 100%;
+        max-width: 360px;
+    }
+}
+@media screen and (max-width:1280px) {
+    html{
+        font-size: 9px;
+    }    
+}
+@media screen and (max-width:991px) {
+    .vh-100{
+        height: auto!important;
+        min-height: 100vh;
+    }
+    body{
+        background-color: var(--terciary-color-mobile);
+    }
+    h1{
+        font-size: 7.5vw;
+    }
+    .fs-3 {
+        font-size: 5.2vw !important;
+    }    
+    .fs-5 {
+        font-size: 4vw !important;
+    } 
+    .fs-6 {
+        font-size: 3.8vw !important;
+    }  
+    .btn.color-secondary {
+        width: 90%;
+    }
+    .logotipo-mobile{
+        max-width: 33vw;
+    }
+    .bottom{
+        background-color: var(--primary-color);
+    }
+    .bg-mobile {
+        height: auto;
+    }
+    .btn span.border-secondary {
+        padding-left: 30px !important;
+    }
+    .agera-gothic {
+        font-size: 19px;
+    }
+    .small {
+        font-size: .63em !important;
+    }
+    .img-fluid{
+        margin-top: -34px;
+    }
+
+}
+@media screen and (max-width:567px) {
+    html{
+        font-size: 10px;
+    }
+    
+}
+@media screen and (min-width:992px) {
+    
+    .bg-desktop{
+           background-image: url('../images/Background-fundo.jpg');
+           background-position: top center;
+           background-size: cover;
+           background-repeat: no-repeat;
+           padding-left: 4vw;
+           padding-right: 4vw;
+    }
+    .content{
+        width: 30vw;        
+    }
+    /* .content-padding{
+        padding-right: 3vw;
+    } */
+    .logotipo{
+        max-width: 15vw;
+    }
+}
+
+@font-face {
+    font-family: 'agera_gothicextra_bold';
+    src: url('../fonts/agera gothic/ageragothic-extrabold.ttf');
+}
